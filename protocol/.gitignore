@@ -1,0 +1,18 @@
+# Build artifacts
+cache/
+out/
+broadcast/
+
+# Local environment. Never commit keys.
+.env
+.env.*
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Gas snapshots are optional local output
+.gas-snapshot
+lcov.info
